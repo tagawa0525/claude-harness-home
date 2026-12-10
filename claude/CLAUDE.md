@@ -14,3 +14,5 @@ claude-harness-home の `claude/CLAUDE.md` で直す。
 - 投げ済みのジョブを番号から待つコマンド: `cd <worktree> && ~/.claude/scripts/slurm-wait.sh <番号>...`（すべてが終わってから
   1 度だけ通知が来る）
 - 待ち行列を見るコマンド: `~/.claude/scripts/slurm-queue.sh`
+- 出力の行: ジョブの番号は `JOB:`、ログは `LOG:`、成否は `EXIT:`（行のジョブの順）、時間は `TIME:`（意味は /slurm-run と
+  `claude/scripts/slurm-run.sh` の先頭）
