@@ -20,6 +20,7 @@ origin の既定のブランチ（main）を重ねる。
 
 ```bash
 git clone https://github.com/tagawa0525/claude-harness-home ~/nix/claude-harness-home
+git -C ~/nix/claude-harness-home remote set-head origin -a   # 同期は origin/HEAD の指すブランチを配布する
 claude-setup sync --site ~/nix/claude-harness-home   # NixOS では claude-sync --site ~/nix/claude-harness-home
 claude-setup settings ...                            # 層の permissions.allow を入れる（rebuild か install-windows.sh）
 ```
