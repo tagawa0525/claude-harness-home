@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(~/.claude/scripts/slurm-run.sh:*)",
+      "Bash(~/.claude/scripts/slurm-wait.sh:*)",
+      "Bash(~/.claude/scripts/slurm-history.sh:*)"
+    ]
+  }
+}
