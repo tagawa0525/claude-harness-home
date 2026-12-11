@@ -1,9 +1,9 @@
 #!/bin/sh
-# slurm-wait.sh — 既にある Slurm のジョブの終わりを番号から待ち、slurm-run.sh の終わりと同じ行を出す。/delegate の担当が
-# 待ちの線（55 分）を超えて終えた後に、親が担当の投げたジョブを引き継いで待つ。番号を複数受け、すべてが終わってから
+# slurm-wait.sh — 既にある Slurm のジョブの終わりを番号から待ち、slurm-run.sh の終わりと同じ行を出す。/delegate のサブエージェントが
+# 待ちの線（55 分）を超えて終えた後に、親がサブエージェントの投げたジョブを引き継いで待つ。番号を複数受け、すべてが終わってから
 # 1 度だけ終わる（親の background の終わりの通知を 1 回にする）。実装は claude-hooks script slurm-wait
 # （終わりの記録の読み方と行の組み立ては slurm-run と同じ関数）。hook の guard-sbatch は background でだけ通し、
-# guard-delegate-wait は担当の呼び出しを止める
+# guard-delegate-wait はサブエージェントの呼び出しを止める
 #
 # Usage: slurm-wait.sh <ジョブの番号>...
 #
